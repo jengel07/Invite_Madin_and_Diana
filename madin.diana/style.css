@@ -1,0 +1,1312 @@
+
+.iphone-pro {
+  background-color: #fdf7f456;
+  display: flex;
+  
+  justify-content: flex-startс; /* или center если хочешь вертикально */
+  align-items: center; /* центрирует по горизонтали */
+  width: 100%;
+  max-width: 430px;
+  
+  box-sizing: border-box;
+}
+/* Контейнер */
+.iphone-pro {
+  max-width: 100%; /* ширина iPhone 14 Pro */
+  
+ 
+  box-sizing: border-box;
+}
+
+.text-block {
+  display: flex;
+ 
+  align-items: center; /* центрируем всё */
+  justify-content: center;
+  text-align: center;
+  
+  max-width: 100%;
+  
+}
+
+
+
+
+.iphone-pro .div {
+  background-color: #fdf7f4;
+  overflow: hidden;
+  width: 430px;
+  height: 3012px;
+  position: relative;
+  max-width: 430px; 
+
+}
+
+.iphone-pro .overlap {
+  position: absolute;
+  width: 329px;
+  height: 523px;
+  top: 2557px;
+  left: 62px;
+}
+
+.iphone-pro .element {
+  position: absolute;
+  width: 329px;
+  height: 523px;
+  top: 0;
+  left: 0;
+  aspect-ratio: 0.63;
+  opacity: 0.9;
+}
+
+.iphone-pro .img {
+  position: absolute;
+  width: 329px;
+  height: 455px;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+
+.iphone-pro .text-wrapper {
+  top: 131px;
+  left: 5px;
+  font-family: 'Patriciana';
+  src: url('/fonts/Patriciana-250.woff2') format('woff2'),
+       url('/fonts/Patriciana-250.woff') format('woff');
+  font-weight: 100;
+  color: #000000;
+  font-size: 36px;
+  line-height: 47.9px;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+
+  /* Анимация появления */
+  opacity: 0;                  /* начальное состояние */
+  transform: translateY(20px); /* эффект лёгкого движения сверху вниз */
+  animation: fadeInTextWrapper 1.5s ease forwards;
+  animation-delay: 5s;         /* задержка перед появлением */
+}
+
+@keyframes fadeInTextWrapper {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.iphone-pro .overlap-group {
+  position: relative;
+  width: 430px;
+  height: 1081px;
+  top: 0;
+  left: 0;
+  max-width: 100%;
+}
+
+.iphone-pro .frame {
+  position: absolute;
+  width: 149px;
+  height: 316px;
+  top: 22px;
+  right: 50%;
+  max-width: 100%;
+}
+
+.iphone-pro .element-2 {
+  top: -1px;
+  
+  font-family: 'Patriciana';
+  src: url('/fonts/Patriciana-Regular.woff2') format('woff2'),
+       url('/fonts/Patriciana-Regular.woff') format('woff');
+  font-weight: 100;
+  color: #000000;
+  font-size: 96px;
+  line-height: 101.8px;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+  max-width: 100%;
+}
+
+/* ключевая анимация */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* общие настройки */
+.day,
+.month,
+.year {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 2s ease forwards;
+}
+
+/* поочередное появление */
+.day {
+  animation-delay: 9ms;
+}
+
+.month {
+  animation-delay: 1s;
+}
+
+.year {
+  animation-delay: 2s;
+}
+
+
+
+.iphone-pro .rectangle {
+  position: absolute;
+  width: 500px;
+  height: 342px;
+  top: 739px;
+  left: 1px;
+  background-color: #ffffff;
+  box-shadow: var(--drop-shadow);
+  
+}
+
+.iphone-pro .line-wrapper {
+  position: absolute;
+  width: 5px;
+  height: 275px;
+  top: 135px;
+  right: 50%;
+  max-width: 100%;
+  
+}
+
+
+
+.iphone-pro .line {
+  position: absolute;
+  width: 1px;
+  height: 0;                  /* начинаем с 0 */
+  top: 0;
+  left: 5px;
+  background: #000;           /* цвет линии */
+  animation: drawLine 3s ease forwards;
+}
+
+@keyframes drawLine {
+  to {
+    height: 264px;             /* конечная высота */
+  }
+}
+
+
+  
+
+
+.iphone-pro .save-the-date-wrapper {
+  position: absolute;
+  width: 134px;
+  height: 26px;
+  top: 128px;
+  right:  5px;
+  /* добавляем эффект появления */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.iphone-pro .save-the-date {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  font-family: 'AGReverence-Roman';
+  src: url('/fonts/AGReverence-Roman.woff2') format('woff2'),
+       url('/fonts/AGReverence-Roman.woff') format('woff');
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 25.8px;
+  white-space: nowrap;
+}
+
+.iphone-pro .e {
+  position: relative;
+  width: 100%; /* Используем проценты */
+  
+ align-content: center;
+  text-align: center;
+  font-family: "Patriciana-Thin", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: 42.6px;
+  max-width: 100%;
+
+}
+
+.iphone-pro .span,
+.iphone-pro .text-wrapper-3 {
+  bottom: 50px;
+  font-weight: 100;
+  text-align: center;
+  margin: 10px;
+
+  /* плавное появление */
+  opacity: 0;                   /* начинаем невидимыми */
+  transition: opacity 1.5s ease; /* плавное проявление */
+  animation: fadeIn 1.5s ease forwards;
+  animation-delay: 3s;          /* задержка перед появлением */
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+
+
+.iphone-pro .text-wrapper-2 {
+  font-family: "Bellota-Regular", Helvetica;
+  font-size: 20px;
+  line-height: 26.6px;
+}
+
+
+.iphone-pro .div-wrapper {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  top: 134px;
+  left: 201px;
+  overflow: hidden;
+  transform: rotate(180deg);
+}
+
+.iphone-pro .img-wrapper {
+  position: relative;
+  height: 264px;
+  top: -263px;
+  left: 1px;
+}
+
+.iphone-pro .line-2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  top: 263px;
+  left: 0;
+  transform: rotate(-180deg);
+  object-fit: cover;
+}
+
+.iphone-pro .element-3 {
+  position: absolute;
+  width: 339px;
+  height: 645px;
+  top: 175px;
+  left: 63px;
+  opacity:0.7;
+  aspect-ratio: 0.58;
+  object-fit: cover;
+  
+}
+
+
+
+.rectangle-2 {
+  position: absolute;
+  width: 380px;
+  height: 730px;
+  top: 9px;
+  left: 15px;
+  z-index: 2;
+  max-width: 100%;
+
+  /* плавное движение влево и вправо */
+  animation: sway 5s ease-in-out infinite alternate;
+}
+
+@keyframes sway {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(15px); /* смещение вправо */
+  }
+  100% {
+    transform: translateX(0);    /* возвращаемся в центр */
+  }
+}
+
+.iphone-pro .frame-2 {
+  
+  position: absolute;
+  height: 236px;
+  top: 419px;
+  max-width: 100%;
+  position: relative;
+  font-family: 'Patriciana';
+  line-height: 73px;
+  text-align: center;
+  z-index: 2;
+  font-size: 65px;
+
+
+
+
+
+  /* обёртка для "рисования" текста */
+  overflow: hidden;
+  
+  opacity: 0;              /* начинаем с прозрачности */
+  animation: drawText 3s ease forwards;
+  animation-delay: 2s;     /* задержка перед стартом */
+}
+
+@keyframes drawText {
+  to {
+    height: 250px;           /* высота строки = line-height */
+    opacity: 1;
+  }
+}
+
+
+.iphone-pro .overlap-group-2 {
+  position: relative;
+  height: 1018px;
+  top: 1050px;
+  right: 50%;
+  max-width: 100%;
+}
+
+
+
+.mask-group {
+    margin-left:180px;
+}
+
+.iphone-pro .mask-group-wrapper {
+  position: absolute;
+  
+  height: 266px;
+  top: 250px;
+  opacity: 0.9;
+
+
+   /* Начальное состояние для анимации появления */
+  opacity: 0;
+  transform: translateY(-20px);
+
+  /* Анимация появления */
+  animation: slideDownFade 3s ease forwards, swayUpDown 5s ease-in-out 4.5s infinite alternate;
+  /* slideDownFade: 1.5s, delay 3s => 3s + 1.5s = 4.5s перед стартом покачивания */
+  animation-delay: 3.2s, 4.5s;
+}
+
+/* Анимация появления сверху вниз */
+@keyframes slideDownFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Анимация покачивания вверх-вниз */
+@keyframes swayUpDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px); /* смещение вниз */
+  }
+  100% {
+    transform: translateY(0);    /* возвращаемся в центр */
+  }
+}
+
+
+.iphone-pro .frame-wrapper {
+  position: absolute;
+   width: 90%;
+  height: 265px;
+  top: 413px;
+   left: 5%;
+  opacity: 0.9;
+}
+
+.iphone-pro .frame-3 {
+  position: relative;
+  height: 266px;
+  left: 50%;
+}
+
+.iphone-pro .mask-group-2 {
+  max-width: 100%;
+  height: 266px;
+  right: 5px;
+  
+  top: 0;
+  /* Начальное состояние для анимации появления */
+  opacity: 0;
+  transform: translateY(-20px);
+
+  /* Анимация появления */
+  animation: slideDownFade 3s ease forwards, swayUpDown 6s ease-in-out 4.5s infinite alternate;
+  /* slideDownFade: 1.5s, delay 3s => 3s + 1.5s = 4.5s перед стартом покачивания */
+  animation-delay: 3.2s, 4.5s;
+}
+
+/* Анимация появления сверху вниз */
+@keyframes slideDownFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Анимация покачивания вверх-вниз */
+@keyframes swayUpDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px); /* смещение вниз */
+  }
+  100% {
+    transform: translateY(0);    /* возвращаемся в центр */
+  }
+}
+
+
+
+.iphone-pro .text-wrapper-5 {
+  width: 301px;
+  top: 390px;
+  left: 50%;
+    font-family: 'Patriciana';
+  src: url('/fonts/Patriciana-Thin.woff2') format('woff2'),
+       url('/fonts/Patriciana-Thin.woff') format('woff');
+  font-weight: 100;
+  color: #000000;
+  font-size: 24px;
+  line-height: 31.9px;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+.iphone-pro .text-wrapper-6 {
+  width: 216px;
+  top: 550px;
+  left: 70%;
+    font-family: 'Patriciana';
+  src: url('/fonts/Patriciana-Thin.woff2') format('woff2'),
+       url('/fonts/Patriciana-Thin.woff') format('woff');
+  font-weight: 100;
+  color: #000000;
+  font-size: 24px;
+  line-height: 31.9px;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+.iphone-pro .text-wrapper-7 {
+  top: 330px;
+  left: 80%;
+  text-shadow: -1px 0px 0.5px #ffffff;
+  font-family: 'Bergamasco';
+  src: url('/fonts/Bergamasco-Regular.woff2') format('woff2'),
+       url('/fonts/Bergamasco-Regular.woff') format('woff');
+  font-weight: 400;
+  color: #000000a3;
+  font-size: 55px;
+  line-height: 73.2px;
+  white-space: nowrap;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+  box-shadow: var(--2);
+}
+
+.iphone-pro .text-wrapper-8 {
+  top: 490px;
+  left: 80%;
+  text-shadow: -1px 0px 0.5px #ffffff;
+  font-family: 'Bergamasco';
+  src: url('/fonts/Bergamasco-Regular.woff2') format('woff2'),
+       url('/fonts/Bergamasco-Regular.woff') format('woff');
+  font-weight: 400;
+  color: #000000a3;
+  font-size: 55px;
+  line-height: 73.2px;
+  white-space: nowrap;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+  box-shadow: var(--2);
+}
+
+.iphone-pro .line-4 {
+  position: absolute;
+  width: 1px;
+  height: 0;               /* начинаем с нулевой высоты */
+  top: 115px;
+  left: 100%;
+  background-color: #000;   /* цвет линии */
+  object-fit: cover;
+
+  /* Анимация прорисовки */
+  animation: drawLine4 1.5s ease forwards;
+  animation-delay: 2s;      /* задержка перед стартом */
+}
+
+@keyframes drawLine4 {
+  to {
+    height: 80px;           /* конечная высота линии */
+  }
+}
+
+
+.iphone-pro .line-3 {
+  position: absolute;
+  width: 1px;
+  height: 0;               /* начинаем с нулевой высоты */
+  top: 265px;
+  left: 100%;
+  background-color: #000;   /* цвет линии */
+  object-fit: cover;
+
+  /* Анимация прорисовки */
+  animation: drawLine3 1.5s ease forwards;
+  animation-delay: 3s;      /* задержка перед стартом */
+}
+
+@keyframes drawLine3 {
+  to {
+    height: 60px;           /* конечная высота линии */
+  }
+}
+
+
+
+.iphone-pro .line-5 {
+  position: absolute;
+  width: 1px;
+  height: 0;               /* начинаем с нулевой высоты */
+  top: 430px;
+  left: 100%;
+  background-color: #000;   /* цвет линии */
+  object-fit: cover;
+
+  /* Анимация прорисовки */
+  animation: drawLine5 1.5s ease forwards;
+  animation-delay: 4s;      /* задержка перед стартом */
+}
+
+@keyframes drawLine5 {
+  to {
+    height: 60px;           /* конечная высота линии */
+  }
+}
+
+
+.iphone-pro .line-6 {
+  position: absolute;
+  width: 1px;
+  height: 0;               /* начинаем с нулевой высоты */
+  top: 630px;
+  left: 100%;
+  background-color: #000;   /* цвет линии */
+  object-fit: cover;
+
+  /* Анимация прорисовки */
+  animation: drawLine6 1.5s ease forwards;
+  animation-delay: 5s;      /* задержка перед стартом */
+}
+
+@keyframes drawLine6 {
+  to {
+    height: 120px;           /* конечная высота линии */
+  }
+}
+
+
+
+.iphone-pro .text-wrapper-9 {
+  top: 771px;
+  left: 60%;
+    font-family: 'Patriciana';
+  src: url('/fonts/Patriciana-Thin.woff2') format('woff2'),
+       url('/fonts/Patriciana-Thin.woff') format('woff');
+  font-weight: 100;
+  color: #000000;
+  font-size: 48px;
+  line-height: 63.8px;
+  white-space: nowrap;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+  max-width: 100%;
+}
+
+.iphone-pro .image {
+  position: absolute;
+  width: 373px;
+  height: 500px;
+  top: 830px;
+  left: 50%;
+  aspect-ratio: 2.03;
+}
+
+.timing-title {
+  display: flex;
+  align-items: center;      /* выравниваем линии и текст по вертикали */
+  justify-content: center;  /* весь блок по центру */
+  gap: 40px;                /* отступ между линией и словом */
+  margin-top: 120px;        /* вместо top в .text-wrapper-10 */
+  position: relative;
+}
+
+.iphone-pro .text-wrapper-10 {
+  top: 200px;
+  max-width: 100%;
+   font-family: 'Patriciana';
+  src: url('/fonts/Patriciana-Thin.woff2') format('woff2'),
+       url('/fonts/Patriciana-Thin.woff') format('woff');
+  font-weight: 100;
+  color: #000;
+  font-size: 50px;
+  line-height: 63.8px;
+  white-space: nowrap;
+  text-align: center;
+  position: relative;
+  left: 50%;
+}
+
+.iphone-pro .frame-4 {
+  position: absolute;
+  width: 688px;
+  height: 379px;
+  top: 452px;
+  left: 0;
+  opacity: 0.9;
+}
+
+.iphone-pro .frame-5 {
+  position: absolute;
+  width: 399px;
+  height: 379px;
+  left: 50%;
+  max-width: 100%;
+}
+
+.iphone-pro .mask-group-3 {
+  position: absolute;
+  width: 399px;
+  height: 242px;
+  top: 140px;
+  left: 5%;
+  max-width: 100%;
+  
+  
+  
+  /* Начальное состояние для анимации появления */
+  opacity: 0;
+  transform: translateY(-20px);
+
+  /* Анимация появления */
+  animation: slideDownFade 1.5s ease forwards, swayUpDown 8s ease-in-out 4.5s infinite alternate;
+  /* slideDownFade: 1.5s, delay 3s => 3s + 1.5s = 4.5s перед стартом покачивания */
+  animation-delay: 3s, 4.5s;
+}
+
+/* Анимация появления сверху вниз */
+@keyframes slideDownFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Анимация покачивания вверх-вниз */
+@keyframes swayUpDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px); /* смещение вниз */
+  }
+  100% {
+    transform: translateY(0);    /* возвращаемся в центр */
+  }
+}
+
+
+.iphone-pro .element-wrapper {
+  position: relative;
+  max-width: 100%;
+  height: 275px;
+  top: 0;
+ 
+  aspect-ratio: 1.51;
+  opacity: 0.9;
+}
+
+.iphone-pro .element-4  {
+  position: relative;
+  width: 350px;
+  height: 242px;
+  top: 0px;
+  left: 45%;
+  max-width: 100%;
+ 
+
+  /* Начальное состояние для анимации появления */
+  opacity: 0;
+  transform: translateY(-20px);
+
+  /* Анимация появления */
+  animation: slideDownFade 1.5s ease forwards, swayUpDown 4s ease-in-out 4.5s infinite alternate;
+  /* slideDownFade: 1.5s, delay 3s => 3s + 1.5s = 4.5s перед стартом покачивания */
+  animation-delay: 3s, 4.5s;
+}
+
+/* Анимация появления сверху вниз */
+@keyframes slideDownFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Анимация покачивания вверх-вниз */
+@keyframes swayUpDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px); /* смещение вниз */
+  }
+  100% {
+    transform: translateY(0);    /* возвращаемся в центр */
+  }
+}
+
+
+
+.iphone-pro .text-wrapper-11 {
+  position: absolute;
+  width: 592px;
+  top: 1095px;
+  left: -90px;
+    font-family: 'AGReverence-Roman';
+  src: url('/fonts/AGReverence-Roman.woff2') format('woff2'),
+       url('/fonts/AGReverence-Roman.woff') format('woff');
+  font-weight: 500;
+  color: #000000;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 1.44px;
+  line-height: 63.8px;
+}
+
+.iphone-pro .overlap-2 {
+  position: absolute;
+  width: 337px;
+  height: 36px;
+  top: 2510px;
+  left: 37px;
+}
+
+.iphone-pro .rectangle-3 {
+  position: absolute;
+  width: 337px;
+  height: 35px;
+  top: 1px;
+  left: 0;
+  background-color: #553f34;
+  box-shadow: var(--);
+}
+
+.iphone-pro .text-wrapper-12 {
+  top: 8px;
+  left: 82px;
+  font-family: "AGReverence-Roman-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 23.9px;
+  white-space: nowrap;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+.iphone-pro .text-wrapper-13 {
+  width: 337px;
+  top: 0;
+  left: 0;
+  font-family: 'Bellefair';
+  src: url('/fonts/Bellefair-Regular.woff2') format('woff2'),
+       url('/fonts/Bellefair-Regular.woff') format('woff');
+  font-weight: 400;
+  color: transparent;
+  font-size: 18px;
+  line-height: 23.9px;
+  text-decoration: underline;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+
+.iphone-pro .text-wrapper-14 {
+  position: absolute;
+  top: -1px;
+  
+   font-family: 'Bellefair';
+  src: url('/fonts/Bellefair-Regular.woff2') format('woff2'),
+       url('/fonts/Bellefair-Regular.woff') format('woff');
+  font-weight: 400;
+  color: #4e4e4e;
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 47.9px;
+  white-space: nowrap;
+}
+
+.iphone-pro .text-wrapper-15 {
+  
+  position: absolute;
+  top: -1px;
+   font-family: 'Bellefair';
+  src: url('/fonts/Bellefair-Regular.woff2') format('woff2'),
+       url('/fonts/Bellefair-Regular.woff') format('woff');
+  font-weight: 400;
+  color: #4e4e4e;
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 47.9px;
+  white-space: nowrap;
+}
+
+.iphone-pro .text-wrapper-16 {
+  
+  position: absolute;
+  top: -1px;
+   font-family: 'Bellefair';
+  src: url('/fonts/Bellefair-Regular.woff2') format('woff2'),
+       url('/fonts/Bellefair-Regular.woff') format('woff');
+  font-weight: 400;
+  color: #4e4e4e;
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 47.9px;
+  white-space: nowrap;
+}
+
+.iphone-pro .text-wrapper-17 {
+  position: absolute;
+  top: -1px;
+  
+   font-family: 'Bellefair';
+  src: url('/fonts/Bellefair-Regular.woff2') format('woff2'),
+       url('/fonts/Bellefair-Regular.woff') format('woff');
+  font-weight: 400;
+  color: #4e4e4e;
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 47.9px;
+  white-space: nowrap;
+}
+
+.iphone-pro .overlap-3 {
+  position: absolute;
+  width: 255px;
+  height: 25px;
+  top: 2457px;
+  left: 62px;
+}
+
+.iphone-pro .text-wrapper-18 {
+  bottom: 55px;
+  left: 1%;
+ font-family: 'Bellefair';
+  font-weight: 400;
+  color: #4e4e4e;
+  font-size: 15px;
+  line-height: 20px;
+  white-space: nowrap;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+}
+
+.iphone-pro .location {
+  position: absolute;
+  width: 51px;
+  height: 25px;
+  top: 0;
+  left: 0;
+}
+
+
+/* Original CSS code should be injected here */
+
+/* Additional semantic improvements */
+.iphone-pro .e {
+  position: absolute;
+  width: 368px;
+  top: 747px;
+  
+  font-family: "Patriciana-Thin", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 42.6px;
+}
+
+.iphone-pro .e p {
+  margin: 0;
+}
+
+.iphone-pro .e .span {
+    font-family: 'Patriciana';
+  src: url('/fonts/Patriciana-Regular.woff2') format('woff2'),
+       url('/fonts/Patriciana-Regular.woff') format('woff');
+  font-weight: 100;
+  display: block;
+
+  
+ 
+}
+
+.iphone-pro .e .text-wrapper-3 {
+    font-family: 'AGReverence-Roman';
+  src: url('/fonts/AGReverence-Roman.woff2') format('woff2'),
+       url('/fonts/AGReverence-Roman.woff') format('woff');
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 26.6px;
+}
+
+.iphone-pro .text-wrapper-13 {
+  width: 337px;
+  height: 35px;
+  top: 0;
+  left: 0;
+  font-family: "AGReverence-Roman-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 23.9px;
+  position: absolute;
+  text-align: center;
+  letter-spacing: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.iphone-pro .text-wrapper-13:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.iphone-pro .text-wrapper-13:focus {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+
+/* Секция с календарем */
+
+.calendar-grid span:nth-child(21) {
+  position: relative; /* чтобы ::before располагался внутри */
+  padding: 4px;
+}
+
+/* Псевдоэлемент для фоновой картинки */
+.calendar-grid span:nth-child(21)::before {
+  content: "";
+  position: absolute;
+  inset: 3px 0 0 3px; /* растягиваем на весь span */
+  background-image: url('img/image-02.png');
+  background-repeat: no-repeat;
+  background-size: 110% auto;
+  background-position: center 200%;
+  opacity: 0; /* начинаем невидимыми */
+  z-index: 0; /* фон за текстом */
+
+  /* Анимация появления */
+  animation: fadeInImage 1.5s ease forwards;
+  animation-delay: 3s; /* задержка 3 секунды */
+}
+
+@keyframes fadeInImage {
+  to {
+    opacity: 1; /* конечная прозрачность */
+  }
+}
+
+.calendar-section {
+  margin-top: 60px;
+  margin-bottom: 30px;
+}
+
+.calendar-title {
+  font-family: 'AGReverence-Roman', serif;
+  font-size: 28px;
+  text-align: center;
+ 
+  color: #000;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(6, 34px); /* Измените это свойство */
+    
+    max-width: 340px;
+    margin: 0 auto;
+    font-size: 16px;
+    text-align: center;
+}
+.calendar-grid span {
+  padding: 6px;
+}
+
+.calendar-grid .day-of-week {
+  font-weight: 600;
+  color: #555;
+}
+
+.calendar-grid .highlighted-date {
+  font-weight: 700;
+  color: #fff;
+  background-color: #553f34;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+.overlap {
+  position: relative;
+  text-align: center;
+  padding: 60px 20px;
+}
+.overlap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("img/kaalla.png") center/cover no-repeat;
+  opacity: 0.9; /* прозрачность, чтобы текст лучше читался */
+  z-index: 0;
+  border-radius: 16px;
+}
+.overlap h1 {
+  position: relative;
+  z-index: 1;
+  color: #222; /* можно поменять под фон */
+}
+element.style {
+  margin-top: 5px;
+}
+.countdown-section {
+  margin-top: 5px; /* Поднимаем секцию на 30px выше */
+  text-align: center;
+  align-content: center;
+  
+}
+
+.countdown-title {
+  font-family: 'Patriciana', serif;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #000;
+  align-content: center;
+  
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+ 
+}
+
+.countdown div {
+  background: #fdf7f4;
+  border: 1px solid #553f34;
+  border-radius: 12px;
+  padding: 5px 5px 5px 5px ;
+  min-width: 60px;
+  min-height: 50px;
+}
+
+.countdown span {
+    font-family: 'Patriciana';
+  src: url('/fonts/Patriciana-Regular.woff2') format('woff2'),
+       url('/fonts/Patriciana-Regular.woff') format('woff');
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+  color: #553f34;
+}
+
+.countdown p {
+  font-family: 'Bellota Text', sans-serif; 
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: #333;
+}
+.countdown-section {
+  text-align: center;
+  margin: 0px 0; /* отступ сверху и снизу */
+  position: relative; /* чтобы не конфликтовал с абсолютами */
+  z-index: 10; /* чтобы не прятался под фоном */
+}
+
+.background {
+  position: fixed;    /* закрепляем */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* чтобы растянуть */
+  z-index: -1;        /* отправляем назад */
+}
+.map-button {
+  display: inline-block;
+  width: 100%;
+  max-width: 380px;
+  margin: 30px auto 0 auto;  
+  padding: 12px 0;
+  background-color: #553f34;
+  color: #fff;
+  font-family: 'AGReverence-Roman', serif;
+  font-size: 16px;
+  text-decoration: none;
+  text-align: center;
+  text-transform: uppercase;
+  
+  
+
+  transition: background-color 0.3s;
+}
+
+.map-button:hover {
+  background-color: #ad9285;;
+}
+/* Пульсация */
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.2); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* 🔊 Кнопка звука */
+
+.sound-btn {
+  position: fixed;          /* фиксируем относительно окна */
+  top: 5%;                  /* небольшой отступ сверху */
+  right: 5px;               /* всегда 5px от правого края */
+  width: 40px;              /* фиксированный размер кнопки */
+  height: 40px;
+  background: rgba(255, 220, 220, 0);
+  opacity: 0.6;
+  border: 1px solid #000;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 4px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* Медиазапросы для маленьких экранов */
+@media (max-width: 480px) {
+  .sound-btn {
+    top: 4%;
+    width: 35px;
+    height: 35px;
+  }
+}
+
+@media (max-width: 375px) {
+  .sound-btn {
+    top: 3%;
+    width: 30px;
+    height: 30px;
+  }
+}
+
+
+
+
+.sound-btn:hover {
+  background: rgba(255,255,255,1);
+  opacity: 0.5;
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+#sound-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  z-index: 1000;
+}
+
+.hidden {
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none; /* Чтобы нельзя было кликнуть пока скрыта */
+}
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+    max-width: 100%;
+}
